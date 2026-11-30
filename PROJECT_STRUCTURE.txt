@@ -1,0 +1,12 @@
+personal-finance-platform/
+|-- pom.xml
+|-- database.sql
+|-- README.md
+|-- src/main/java/com/finance/
+|   |-- controller/AddTransactionServlet.java
+|   |-- dao/TransactionDAO.java
+|   |-- model/Transaction.java
+|   `-- util/DBConnection.java
+`-- src/main/webapp/
+    |-- index.jsp
+    `-- css/style.css
